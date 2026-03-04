@@ -81,33 +81,15 @@ Matriz de correlación, boxplots y gráficos de barras que cruzan variables num�
 
 ---
 
-> Para agregar capturas de los gráficos, exporta cada figura desde el notebook con `plt.savefig('img/nombre.png', dpi=150, bbox_inches='tight')` y súbelas a una carpeta `/img` en el repositorio.
-
----
-
 ## 🚀 Cómo ejecutar
 
-### Opción A — Google Colab (recomendado)
+### — Google Colab (recomendado)
 
 1. Abre [Google Colab](https://colab.research.google.com/)
 2. Ve a **Archivo → Subir notebook** y sube `TelecomX_Latam.ipynb`
 3. Ejecuta todas las celdas con **Runtime → Run all**
 
 Los datos se descargan automáticamente desde GitHub. No se requiere configuración adicional.
-
-### Opción B — Ejecución local
-
-```bash
-# Clonar el repositorio
-git clone https://github.com/tu-usuario/telecomx-latam-churn.git
-cd telecomx-latam-churn
-
-# Instalar dependencias
-pip install pandas matplotlib seaborn plotly requests
-
-# Abrir el notebook
-jupyter notebook TelecomX_Latam.ipynb
-```
 
 ---
 
